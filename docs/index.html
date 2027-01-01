@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Test đầu vào IELTS</title>
+<meta name="claude:search" content="Bài test đầu vào IELTS miễn phí bằng tiếng Việt, khoảng 25 phút, có đề riêng cho học sinh cấp 3 và người đi làm. Người học làm phần ngữ pháp, nghe, đọc, viết rồi nhận band ước lượng, lỗ hổng cần vá, lộ trình và lịch học bảy ngày. Giao diện cam đào, viền đen, đường chạy hình vô cực có mốc band. Còn gọi là placement test, kiểm tra trình độ.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Test đầu vào IELTS miễn phí, khoảng 25 phút. Xem ngay band ước lượng, lỗ hổng cần vá và lịch học tuần đầu tiên.">
+<meta name="theme-color" content="#FF9D6E">
+<!-- xem-truoc: tools/build_web.py tự điền khi config.js đã có link công khai -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Bạn đang ở band mấy? Test đầu vào IELTS miễn phí">
+<meta property="og:description" content="Test đầu vào IELTS miễn phí, khoảng 25 phút. Xem ngay band ước lượng, lỗ hổng cần vá và lịch học tuần đầu tiên.">
+<meta property="og:url" content="https://apollo-6720.github.io/kaiden-ielts/">
+<meta property="og:image" content="https://apollo-6720.github.io/kaiden-ielts/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /xem-truoc -->
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Paytone+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="dau">
+  <a class="ten" href="#top" data-lam="ve-nha"><img src="img/mark.png" alt="" width="52" height="34"><span data-ten>Kaiden English</span></a>
+  <ol class="tien-do" id="tien-do" hidden></ol>
+  <a class="nut nho" data-zalo-goi target="_blank" rel="noopener"><span>Hỏi <span class="an-nho">qua </span>Zalo</span></a>
+</header>
+
+<main id="man">
+
+  <div id="nha">
+    <section class="mo-dau">
+      <div class="loi">
+        <h1>Bạn đang ở band mấy?</h1>
+        <p class="to">Test đầu vào IELTS miễn phí, khoảng 25 phút. Xem ngay band ước lượng, lỗ hổng cần vá và lịch học cho tuần đầu tiên.</p>
+        <div id="dang-do" hidden></div>
+        <p class="nhan">Chọn đề dành cho bạn</p>
+        <button class="chon" data-lam="chon-nhom" data-nhom="hs">
+          <span class="vien la"><b>Học sinh cấp 3</b><small>Bài nghe, bài đọc về trường lớp và câu lạc bộ</small></span>
+          <span class="o vang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 8v11H8"/></svg></span>
+        </button>
+        <button class="chon" data-lam="chon-nhom" data-nhom="ad">
+          <span class="vien ngoc"><b>Người đi làm</b><small>Bài nghe, bài đọc về công ty và đồng nghiệp</small></span>
+          <span class="o vang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 8v11H8"/></svg></span>
+        </button>
+        <p class="nhe tren-cam">Không cần tài khoản. Bài làm nằm trên máy bạn cho tới khi bạn tự gửi.</p>
+      </div>
+      <div class="tranh" id="tranh-nha"></div>
+    </section>
+
+    <section class="khoi">
+      <h2>Trong 25 phút có gì</h2>
+      <div class="bang">
+        <div><b>Ngữ pháp và từ vựng</b><strong>6 phút</strong><p>Tối đa 17 câu, dễ trước khó sau. Khi bắt đầu quá sức, bài tự dừng chứ không bắt bạn đoán mò.</p></div>
+        <div><b>Nghe</b><strong>5 phút</strong><p>Một đoạn nghe, 8 câu. Độ khó chọn theo kết quả phần trước nên vừa tầm với bạn.</p></div>
+        <div><b>Đọc</b><strong>12 phút</strong><p>Một bài đọc, 8 đến 9 câu, có True / False / Not Given như đề thật.</p></div>
+        <div><b>Viết</b><strong>tuỳ chọn</strong><p>Một đoạn ngắn khoảng 12 phút. <span data-neu="chamBaiViet">Giáo viên đọc và gửi nhận xét qua Zalo.</span></p></div>
+      </div>
+    </section>
+
+    <section class="khoi" id="vi-du"></section>
+
+    <section class="khoi doi">
+      <div class="the la">
+        <h2>Học sinh cấp 3: IELTS còn đáng học không?</h2>
+        <p>Còn, nhưng cách dùng đã đổi.</p>
+        <ul>
+          <li><b>Xét tuyển đại học:</b> chứng chỉ vẫn được quy đổi sang điểm môn Tiếng Anh, mỗi trường một bảng. Cùng một tấm 6.5 cho năm 2027: Bách khoa Hà Nội tính 9,5 điểm, Kinh tế Quốc dân và Luật TP.HCM tính 9, Ngoại thương tính 8,75.</li>
+          <li><b>Điểm cộng:</b> năm 2027 tổng điểm cộng tối đa chỉ còn 0,5 trên thang 30, từ 2028 thì bỏ hẳn.</li>
+          <li><b>Tốt nghiệp THPT:</b> dự thảo quy chế 2027 tiếp tục miễn thi môn Ngoại ngữ cho IELTS từ 4.0.</li>
+        </ul>
+        <p class="nhe">Kiểm tra ngày 1/1/2027. Quy định có thể thay đổi, hãy đọc đề án của trường bạn chọn. Nguồn: <a href="https://vietnamnet.vn/loat-dai-hoc-quy-doi-diem-ielts-tu-5-0-trong-nam-2027-2589353.html" target="_blank" rel="noopener">VietNamNet</a>, <a href="https://tuoitre.vn/tuyen-sinh-nam-2027-truong-dai-hoc-ngoai-thuong-quy-doi-ielts-80-sang-10-diem-tieng-anh-nang-diem-sat-100261230174413009.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>, <a href="https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/diem-cong-tuyen-sinh-dai-hoc-nam-2027-nam-2028-theo-thong-tu-952026tt-bgddt-duoc-quy-dinh-ra-sao-302092.html" target="_blank" rel="noopener">Thư viện Pháp luật</a>, <a href="https://vnexpress.net/du-kien-them-chung-chi-duoc-mien-thi-tot-nghiep-tieng-anh-5149729.html" target="_blank" rel="noopener">VnExpress</a>.</p>
+      </div>
+      <div class="the ngoc">
+        <h2>Người đi làm: học lúc nào cho kịp?</h2>
+        <p>Năm giờ một tuần là đủ để bắt đầu, nếu đặt đúng chỗ trong ngày.</p>
+        <ul>
+          <li><b>Lúc nấu ăn, dọn nhà:</b> nghe 20 phút.</li>
+          <li><b>Giờ nghỉ trưa:</b> năm cụm từ mới, mỗi cụm một câu về công việc của bạn.</li>
+          <li><b>Buổi tối:</b> vá một lỗ hổng trong 25 phút.</li>
+          <li><b>Cuối tuần:</b> viết một đoạn, đọc một bài.</li>
+        </ul>
+        <p class="nhe">Từ 5.0 lên 6.0 cần khoảng 190 giờ: học 5 giờ một tuần thì mất chừng 9 tháng, 8 giờ một tuần thì chừng nửa năm. Đây là ước tính, suy từ <a href="https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours" target="_blank" rel="noopener">hướng dẫn về giờ học của Cambridge</a>.</p>
+      </div>
+    </section>
+
+    <section class="khoi">
+      <h2>Câu hỏi thường gặp</h2>
+      <div class="hoi">
+        <details><summary>Kết quả chính xác tới đâu?</summary><p>Đây là ước lượng từ khoảng 30 câu, có thể lệch nửa band, đôi khi hơn. Nó đủ để chọn lớp và biết nên học gì trước, nhưng không thay được điểm thi thật. Nói và Viết cần giáo viên chấm.</p></details>
+        <details><summary>Mình mất gốc thì có làm được không?</summary><p>Được. Những câu đầu rất dễ, và bài tự dừng khi bắt đầu quá sức. Biết mình đang ở đâu là bước đầu tiên của việc lấy lại gốc.</p></details>
+        <details><summary>Thông tin của mình đi đâu?</summary><p>Bài làm lưu trong trình duyệt của bạn, không gửi lên máy chủ nào. Chỉ khi bạn tự chép kết quả và dán vào Zalo thì giáo viên mới nhận được.</p></details>
+        <details><summary>Đề này có phải đề thi thật không?</summary><p>Không. Bài nghe, bài đọc và câu hỏi đều viết riêng theo dạng IELTS. <span data-ten>Kaiden English</span> không liên kết với đơn vị tổ chức kỳ thi IELTS.</p></details>
+      </div>
+    </section>
+  </div>
+
+  <div id="lam" hidden></div>
+</main>
+
+<footer class="cuoi">
+  <p><b data-ten>Kaiden English</b> · Zalo <a data-zalo-goi target="_blank" rel="noopener"><span data-zalo></span></a></p>
+  <p>Bài luyện theo dạng IELTS, không phải đề thi thật. Nhân vật và tổ chức trong bài nghe, bài đọc là hư cấu. Giọng đọc tạo bằng mô hình mã nguồn mở Kokoro-82M.</p>
+</footer>
+
+<dialog id="hop"></dialog>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="score.js"></script>
+<script src="duong-chay.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bàn tuyển sinh</title>
+<meta name="claude:search" content="Công cụ cho giáo viên tiếng Anh: dán tin nhắn kết quả test đầu vào IELTS từ Zalo, xem hồ sơ người học, gợi ý tư vấn, soạn tin nhắn, chấm bài viết, trả lời câu hỏi hay gặp, số liệu tuyển sinh. Còn gọi là CRM lớp học, quản lý học viên tiềm năng.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FF9D6E">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Paytone+One&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="giao-vien.css">
+</head>
+<body class="ban">
+<header class="dau">
+  <span class="ten"><img src="img/mark.png" alt="" width="52" height="34"><span>Bàn tuyển sinh</span></span>
+  <nav class="muc-luc" id="muc-luc" aria-label="Các phần">
+    <button data-lam="xem" data-v="nguoi">Người học</button>
+    <button data-lam="xem" data-v="cham">Chấm bài viết</button>
+    <button data-lam="xem" data-v="hoi">Câu hỏi hay gặp</button>
+    <button data-lam="xem" data-v="dang">Bài đăng</button>
+    <button data-lam="xem" data-v="so">Số liệu</button>
+    <button data-lam="xem" data-v="cai">Cài đặt</button>
+  </nav>
+</header>
+<main id="man"></main>
+<dialog id="hop"></dialog>
+<div id="bao" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="score.js"></script>
+<script src="duong-chay.js"></script>
+<script src="cham-viet.js"></script>
+<script src="bai-dang.js"></script>
+<script src="giao-vien.js"></script>
+</body>
+</html>

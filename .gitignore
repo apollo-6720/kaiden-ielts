@@ -1,0 +1,5 @@
+# Chỉ thư mục docs/ (trang test và bàn tuyển sinh) lên kho công khai.
+# Buổi học thử, mã nguồn soạn nội dung và hướng dẫn giữ lại trên máy.
+/*
+!/.gitignore
+!/docs/
